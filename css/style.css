@@ -1,0 +1,96 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  overflow: hidden;
+  height: 100vh;
+  background: url("../image/foto3.png") no-repeat center center/cover;
+  color: #222;
+}
+
+/* Controles */
+.controles {
+  position: fixed;
+  top: 15px;
+  right: 15px;
+  z-index: 10;
+}
+
+.controles button {
+  background: rgba(255, 255, 255, 0.85);
+  border: none;
+  border-radius: 12px;
+  padding: 8px 14px;
+  font-size: 0.9em;
+  cursor: pointer;
+  transition: 0.3s;
+  box-shadow: 0 0 10px rgba(0,0,0,0.3);
+}
+
+.controles button:hover {
+  transform: scale(1.05);
+}
+
+/* Carta */
+.carta {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.hoja {
+  background: rgba(255, 255, 255, 0.9);
+  background-image: url("../imagenes/hoja.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+  border-radius: 20px;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.3);
+  width: 700px;
+  max-width: 90%;
+  padding: 60px;
+  text-align: center;
+  animation: aparecer 1.8s ease;
+}
+
+.hoja h1 {
+  color: #e91e63;
+  font-size: 2.4em;
+  margin-bottom: 15px;
+}
+
+.hoja p {
+  font-size: 1.1em;
+  line-height: 1.7em;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.firma {
+  font-style: italic;
+  color: #c2185b;
+}
+
+.imagenes {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.imagenes img {
+  width: 120px;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.3);
+  transition: transform 0.3s;
+}
+
+.imagenes img:hover {
+  transform: scale(1.08);
+}
+
+@keyframes aparecer {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
